@@ -1,0 +1,16 @@
+{"engine":"docker","what":"idle_cpu_s_per_120s","run":0,"v":2.17}
+{"engine":"docker","what":"npm_ci_bind_s","run":1,"v":16.08}
+{"engine":"docker","what":"npm_ci_volume_s","run":1,"v":5.31}
+{"engine":"docker","what":"npm_ci_bind_s","run":2,"v":15.46}
+{"engine":"docker","what":"npm_ci_volume_s","run":2,"v":5.35}
+{"engine":"docker","what":"npm_ci_bind_s","run":3,"v":15.46}
+{"engine":"docker","what":"npm_ci_volume_s","run":3,"v":5.46}
+{"engine":"docker","what":"bind_files","run":0,"v":53329}
+{"engine":"podman","what":"idle_cpu_s_per_120s","run":0,"v":3.25}
+{"engine":"podman","what":"npm_ci_bind_s","run":1,"v":43.47}
+{"engine":"podman","what":"npm_ci_volume_s","run":1,"v":9.7}
+{"engine":"podman","what":"npm_ci_bind_s","run":2,"v":43.59}
+{"engine":"podman","what":"npm_ci_volume_s","run":2,"v":9.47}
+{"engine":"podman","what":"npm_ci_bind_s","run":3,"v":43.07}
+{"engine":"podman","what":"npm_ci_volume_s","run":3,"v":9.31}
+{"engine":"podman","what":"bind_files","run":0,"v":53329}

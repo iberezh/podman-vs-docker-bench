@@ -1,0 +1,15 @@
+docker t+0: com.apple.Virtualization.VirtualMachine [73388]: 64-bit    Footprint: 4065 MB (16384 bytes per page) | vm running: yes
+docker t+7min: com.docker.backend [73350]: 64-bit    Footprint: 167 MB (16384 bytes per page) | vm running: no
+docker ps after idle: 0.07 s
+== podman build output, health lines:
+time="2026-12-12T19:00:08+03:00" level=warning msg="HEALTHCHECK is not supported for OCI image format and will be ignored. Must use `docker` format"
+time="2026-12-12T19:00:08+03:00" level=warning msg="HEALTHCHECK is not supported for OCI image format and will be ignored. Must use `docker` format"
+time="2026-12-12T19:00:08+03:00" level=warning msg="HEALTHCHECK is not supported for OCI image format and will be ignored. Must use `docker` format"
+(end)
+== docker CLI -> podman socket
+socket: <podman machine api socket>
+server: 6.2.1 Podman Engine Conmon OCI Runtime (crun) Engine 
+docker run via podman ok
+
+Error: unable to inspect "kb-dh": failed to find image kb-dh: kb-dh: image not known
+done

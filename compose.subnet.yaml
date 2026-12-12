@@ -1,0 +1,6 @@
+# Same for both engines: Docker Desktop on this Mac had no free address pool left (33 networks from other projects).
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.99.0.0/24

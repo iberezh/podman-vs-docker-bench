@@ -1,0 +1,14 @@
+{"engine":"docker","what":"start_s","v":3.32}
+{"engine":"docker","what":"mem_idle_mb","v":4630}
+{"engine":"docker","what":"mem_kuma_mb","v":5139}
+{"engine":"docker","what":"mem_after_builds_mb","v":6609}
+{"engine":"docker","what":"image_mb","v":2520}
+{"engine":"docker","what":"image_files_mb","v":1780}
+{"engine":"docker","what":"image_saved_mb","v":645}
+{"engine":"podman","what":"start_s","v":9.53}
+{"engine":"podman","what":"mem_idle_mb","v":373}
+{"engine":"podman","what":"mem_kuma_mb","v":560}
+{"engine":"podman","what":"mem_after_builds_mb","v":1949}
+{"engine":"podman","what":"image_mb","v":1775}
+{"engine":"podman","what":"image_files_mb","v":1758}
+{"engine":"podman","what":"image_saved_mb","v":1775}
